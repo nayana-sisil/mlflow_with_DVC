@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (tracked by DVC, not git)
+data/raw/
+data/processed/
+
+# Models (tracked by DVC)
+models/
+
+# MLflow
+mlruns/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+
+# DVC
+.dvc/tmp/
+
+
+
+mlruns/
+
+models/
+
